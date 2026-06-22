@@ -1,0 +1,1 @@
+powershell -File "D:\github\windows_tool\network_share_close.ps"

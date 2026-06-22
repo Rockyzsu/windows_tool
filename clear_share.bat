@@ -1,0 +1,1 @@
+powershell -File "D:\github\windows_tool\clear_share.ps1"
